@@ -147,6 +147,12 @@ img{
     justify-content: center;
 }
 
+.backShade{
+    background-color: #f0f4fc;
+    border-radius: 32px;
+    padding: min(max(12px, 1%), 32px)
+}
+
 @media print{
 
     *{
