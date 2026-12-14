@@ -1,7 +1,7 @@
 :root{
     --main-dark-blue: #565d69;
     --main-light-blue: #c1cce0;
-    --main-dark-blue-t: #565d6993;
+    --main-dark-blue-t: #565d6972;
     --main-bright-blue:#3f6fc5;
 }
 @font-face {
@@ -76,8 +76,13 @@
     background: var(--main-dark-blue-t);
     font-size: 20px;
     height:48px;
-    color: white;
+    color: rgba(255, 255, 255, 0.562);
     border: none;
+
+}
+
+.carouselWrapper > button:hover{
+    color: rgb(255, 255, 255);
 
 }
 
@@ -86,9 +91,6 @@
 }
 #prevButton{
     translate: 50px
-}
-.carouselWrapper > button:active{
-    transform: scale(0.98);
 }
 
 
