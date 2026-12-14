@@ -202,10 +202,11 @@
 
 @media (max-width: 790px) {
     #nextButton {
-        translate: -40px;
+        translate: -7px 4px;
     }
+
     #prevButton {
-        translate: 40px;
+        translate: 7px 4px;
     }
     .carousel > div img, .carousel div p{
         margin:0px 5px;
