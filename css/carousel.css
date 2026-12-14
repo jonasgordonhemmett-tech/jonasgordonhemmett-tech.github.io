@@ -167,10 +167,10 @@
 }
 
 @media (max-width: 920px) {
-    #nextButton{
+    .nextButton{
     translate: -0px
     }
-    #prevButton{
+    .prevButton{
         translate: 0px
     }
 
