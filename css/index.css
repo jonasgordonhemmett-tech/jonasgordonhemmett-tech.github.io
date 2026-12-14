@@ -98,6 +98,11 @@
     }
 }
 
+@media (min-width: 2000px){
+    .bio{
+        gap: 0 4%;
+    }
+}
 @media (min-width: 2500px) {
     .carouselWrapper {
         margin-left: 8%;
@@ -112,6 +117,8 @@
         margin-left: auto;
         margin-right: auto;
     }
+
+
 
     .bioFlavor .more{
         max-width: 700px;
