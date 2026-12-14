@@ -167,6 +167,13 @@
 }
 
 @media (max-width: 920px) {
+    #nextButton{
+    translate: -40px
+    }
+    #prevButton{
+        translate: 40px
+    }
+
     .carousel{
         width: 328px;
         height: 610px;
