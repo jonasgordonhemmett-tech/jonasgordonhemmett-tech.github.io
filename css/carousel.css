@@ -168,10 +168,10 @@
 
 @media (max-width: 920px) {
     #nextButton{
-    translate: -40px
+    translate: -0px
     }
     #prevButton{
-        translate: 40px
+        translate: 0px
     }
 
     .carousel{
