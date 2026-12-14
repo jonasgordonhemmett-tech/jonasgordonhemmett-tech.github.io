@@ -86,16 +86,7 @@
 
 
 @media (min-width: 1900px) {
-    .large {
-        width: 956px;
-        height: 478px;
-    }
-
-    /* .half {
-        width: 478px;
-    } */
-
-    .large>div p {
+        .large>div p {
         padding: 10px;
         width: 430px;
         height: 430px;
@@ -105,6 +96,18 @@
         width: 450px;
         height: 450px;
     }
+    .large {
+        width: 956px;
+        height: 478px;
+        
+
+    }
+    
+    .half.large{
+        width: 477px;
+    }
+
+
 }
 @media (min-width: 2500px) {
     .carousel:not(.small){
