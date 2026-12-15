@@ -86,10 +86,10 @@
 
 }
 
-#nextButton{
+.nextButton{
     translate: -50px
 }
-#prevButton{
+.prevButton{
     translate: 50px
 }
 
@@ -174,11 +174,11 @@
 
 
 @media (max-width: 920px) {
-    #nextButton {
+    .nextButton {
         translate: -7px 4px !important;
     }
 
-    #prevButton {
+    .prevButton {
         translate: 7px 4px !important;
     }
 
@@ -207,11 +207,11 @@
 
 
 @media (max-width: 790px) {
-    #nextButton {
+    .nextButton {
         translate: -40px
     }
 
-    #prevButton {
+    .prevButton {
         translate: 40px
     }
     .carousel > div img, .carousel div p{
