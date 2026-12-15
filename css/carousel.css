@@ -1,7 +1,7 @@
 :root{
     --main-dark-blue: #565d69;
     --main-light-blue: #c1cce0;
-    --main-dark-blue-t: #565d6972;
+    --main-dark-blue-t: #565d6950;
     --main-bright-blue:#3f6fc5;
 }
 @font-face {
@@ -86,7 +86,7 @@
 
 }
 
-.nextButton{
+Button{
     translate: -50px
 }
 .prevButton{
