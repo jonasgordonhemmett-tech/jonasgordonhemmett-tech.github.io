@@ -94,30 +94,7 @@
 }
 
 
-@media (min-width: 1900px) {
-        .large>div p {
-        padding: 10px;
-        width: 430px;
-        height: 430px;
-    }
 
-    .large>div img {
-        width: 450px;
-        height: 450px;
-    }
-    .large {
-        width: 956px;
-        height: 478px;
-        
-
-    }
-    
-    .half.large{
-        width: 477px;
-    }
-
-
-}
 @media (min-width: 2500px) {
     .carousel:not(.small){
     width: 1055px;
@@ -138,7 +115,30 @@
     } 
 }
 
+@media (min-width: 1900px) {
+        .large>div p {
+        padding: 10px;
+        width: 430px;
+        height: 430px;
+    }
 
+    .large>div img {
+        width: 450px;
+        height: 450px;
+    }
+    .large {
+        width: 956px;
+        height: 478px;
+        
+
+    }
+    
+    .half.large{
+        width: 528px;
+    }
+
+
+}
 @media (min-width: 2500px) {
     .carouselWrapper{
         margin-bottom: 24px;
@@ -174,11 +174,17 @@
 
 
 @media (max-width: 920px) {
+    #nextButton {
+        translate: -7px 4px !important;
+    }
 
+    #prevButton {
+        translate: 7px 4px !important;
+    }
 
     .carousel{
         width: 328px;
-        height: 610px;
+        height: 640px;
     }
 
     .half{
@@ -202,11 +208,11 @@
 
 @media (max-width: 790px) {
     #nextButton {
-        translate: -7px 4px;
+        translate: -40px
     }
 
     #prevButton {
-        translate: 7px 4px;
+        translate: 40px
     }
     .carousel > div img, .carousel div p{
         margin:0px 5px;
@@ -248,7 +254,6 @@
     }  
 }
 @media (max-width: 360px) {
-
     .carousel{
         width:218px;
         height: 426px;
@@ -273,6 +278,7 @@
 
     }  
 }
+
 
 @media print {
 

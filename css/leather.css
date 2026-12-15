@@ -4,7 +4,7 @@
     --main-bright-blue:#3f6fc5;
 }
 section{
-    margin-bottom: 32%;
+    margin-bottom: 8%;
     margin-left: 12px;
     margin-right: 12px;
 }
@@ -19,14 +19,16 @@ body{
 
 @media (min-width: 2000px){
   section{
-    margin: 0px 48px;
+    margin-left: 48px;
+    margin-right: 48px;
   }
 }
 
 
 @media (min-width: 3000px){
   section{
-    margin: 0px 300px;
+    margin-left: 300px;
+    margin-right: 300px;
   }
 }
 
