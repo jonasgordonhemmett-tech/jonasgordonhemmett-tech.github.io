@@ -197,12 +197,9 @@ section{
 }
 
 @media print{
-    section{
-        margin-left: 0;
-        margin-right: 0
-    }
+
     .bio, .skills, .more, .contact, .carouselWrapper, .bioFlavor {
-        margin: 0px !important; 
+        margin: 20px 0px;
     }
 
     .carouselWrapper{
