@@ -161,6 +161,7 @@ h1 > a{
 }*/
 
 
+
 @media (max-width: 1350px) {    
     header{
         justify-content: center;
@@ -231,6 +232,19 @@ h1 > a{
 }
 
 
+@media (max-width: 310px) {
+    header{
+        padding: 2px
+    }
+    header > div{
+        flex-direction: column;
+        gap: 8px
+    }
+    header a{
+        font-size: 24px;
+    }
+
+}
 
 
 @media print {

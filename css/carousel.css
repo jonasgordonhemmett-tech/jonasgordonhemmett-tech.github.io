@@ -86,11 +86,11 @@
 
 }
 
-Button{
-    translate: -50px
+.nextButton{
+    translate: -50px 3px;
 }
 .prevButton{
-    translate: 50px
+    translate: 50px 3px;
 }
 
 
@@ -174,14 +174,20 @@ Button{
 
 
 @media (max-width: 920px) {
-    .nextButton {
-        translate: -7px 4px !important;
+    .nextButton{
+        translate: -40px;
+    }
+    .prevButton{
+        translate: 40px;
     }
 
-    .prevButton {
-        translate: 7px 4px !important;
+    .carouselWrapper:not(:has(.half)) .nextButton {
+        translate: -7px 4px;
     }
 
+    .carouselWrapper:not(:has(.half)) .prevButton {
+        translate: 7px 4px;
+    }
     .carousel{
         width: 328px;
         height: 640px;
@@ -207,13 +213,13 @@ Button{
 
 
 @media (max-width: 790px) {
-    .nextButton {
+    /* .nextButton {
         translate: -40px
     }
 
     .prevButton {
         translate: 40px
-    }
+    } */
     .carousel > div img, .carousel div p{
         margin:0px 5px;
     }
@@ -254,6 +260,7 @@ Button{
     }  
 }
 @media (max-width: 360px) {
+    
     .carousel{
         width:218px;
         height: 426px;
@@ -279,7 +286,15 @@ Button{
     }  
 }
 
+@media (max-width: 310px) {
+    .nextButton {
+        translate: -40px;
+    }
 
+    .prevButton {
+        translate: 40px;
+    }
+}
 @media print {
 
     .carouselWrapper{
