@@ -89,11 +89,11 @@ section{
 
 
 
-@media (max-width: 1359px) {
+/* @media (max-width: 1359px) {
     .contact{
     flex: 0 1 700px;
     }
-}
+} */
 
 .skills{
     margin-bottom: 48px;
