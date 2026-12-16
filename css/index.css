@@ -81,7 +81,7 @@ section{
     }
 }
 
-@media (max-width: 200px) {
+@media (max-width: 2000px) {
     .contact{
     flex: 0 1 550px;
     }
@@ -149,12 +149,6 @@ section{
     }
 } */
 
-@media (max-width: 1502px) {
-
-    /* .carouselWrapper{
-        margin: 0 auto;
-    } */
-}
 
 @media (max-width:1500px){
     .bioFlavor{
