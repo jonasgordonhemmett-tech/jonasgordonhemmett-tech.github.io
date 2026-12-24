@@ -35,9 +35,10 @@ section{
     max-width: 700px;
 }
 
-@media (max-width:1016px){
+@media (max-width:1035px){
     .bioText{
         flex: 0 1 700px;
+        margin-bottom: 24px;
     }
 }
 
@@ -80,7 +81,7 @@ section{
     }
 }
 
-@media (max-width: 200px) {
+@media (max-width: 2000px) {
     .contact{
     flex: 0 1 550px;
     }
@@ -88,11 +89,11 @@ section{
 
 
 
-@media (max-width: 1359px) {
+/* @media (max-width: 1359px) {
     .contact{
     flex: 0 1 700px;
     }
-}
+} */
 
 .skills{
     margin-bottom: 48px;
@@ -101,7 +102,7 @@ section{
 
 }
 
-@media (max-width:1359px){
+@media (max-width:1300px){
     .skills{
         max-width: 700px;
         width: 700px;
@@ -148,12 +149,6 @@ section{
     }
 } */
 
-@media (max-width: 1502px) {
-
-    /* .carouselWrapper{
-        margin: 0 auto;
-    } */
-}
 
 @media (max-width:1500px){
     .bioFlavor{
@@ -171,14 +166,19 @@ section{
     .bioText{
         max-width: none;   
     }
+    
 }
 @media (max-width: 575px) {
    .jonasPic {
          width: 350px;
     }
+}
 
-
-
+@media (max-width:1192px){
+    .bioText{
+        max-width: none;   
+    }
+    
 }
 @media (max-width: 500px) {
     li{
